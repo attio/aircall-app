@@ -56,4 +56,4 @@ pnpm run dev
 | `src/utils/`          | Shared helpers (logger).                                                          |
 | `src/assets/`         | App icon and static assets.                                                       |
 
-See [AGENTS.md](./AGENTS.md) for full SDK usage notes and coding guidelines.
+See [AGENTS.md](./AGENTS.md) for the decisions and vendor quirks to know before changing the code.
